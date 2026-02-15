@@ -28,4 +28,11 @@ models:
         data_tests:
           - unique
           - not_null
-  
+  - name: test
+    description: "test file"
+    columns:
+      - name: c_custkey
+        description: "cutomer key"
+        data_tests:
+          - unique
+          - not_null
