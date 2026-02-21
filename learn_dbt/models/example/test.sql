@@ -1,3 +1,4 @@
+{{config(materialized='table')}}
 
 select c.c_custkey, c.c_name , c.c_nationkey as nation,
 sum(o.o_totalprice) as total_order_price_per_cust 

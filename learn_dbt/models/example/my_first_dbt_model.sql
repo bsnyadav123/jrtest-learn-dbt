@@ -7,7 +7,7 @@
     Try changing "table" to "view" below
 */
 
-{{ config(materialized='table') }}
+{{ config(materialized='table',schema='dbt_sc', alias='first_table') }}
 
 with source_data as (
 
